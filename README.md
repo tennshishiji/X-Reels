@@ -1,4 +1,4 @@
-# X Reels — Safari 兼容存档版
+# X Reels — Safari 兼容
 
 这是 [BenLi.ybl 的 X Reels 用户脚本](https://greasyfork.org/en/scripts/600242-x-reels-tiktok-style-video-feed-for-x-twitter) 的个人存档版本，并记录了 Safari + Userscripts 的兼容修复。
 
